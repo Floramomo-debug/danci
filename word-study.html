@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>英文单词发音&学习表</title>
+    <style>
+        body { font-family: "Microsoft YaHei", Arial, sans-serif; max-width: 900px; margin: 0 auto; padding: 25px; background-color: #f9f9f9; }
+        h1 { text-align: center; color: #2c3e50; margin-bottom: 30px; }
+        .category { font-size: 22px; font-weight: bold; color: #3498db; margin: 30px 0 15px; padding-left: 10px; border-left: 4px solid #3498db; }
+        .word-item { display: flex; align-items: center; padding: 12px 15px; margin: 8px 0; background-color: white; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .word { font-size: 20px; font-weight: bold; color: #2c3e50; min-width: 120px; }
+        .phonetic { font-style: italic; color: #e74c3c; margin: 0 20px; min-width: 150px; }
+        .meaning { color: #7f8c8d; font-size: 16px; flex: 1; }
+        .play-btn { padding: 8px 16px; background-color: #2ecc71; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 14px; transition: background-color 0.3s; }
+        .play-btn:hover { background-color: #27ae60; }
+    </style>
+</head>
+<body>
+    <h1>英文单词发音&学习表</h1>
+
+    <!-- 职业类单词 -->
+    <div class="category">职业类</div>
+    <div class="word-item">
+        <span class="word">clown</span>
+        <span class="phonetic">/klaʊn/</span>
+        <span class="meaning">n. 小丑；爱开玩笑的人</span>
+        <button class="play-btn" onclick="playPronunciation('clown')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">film star</span>
+        <span class="phonetic">/fɪlm stɑː(r)/</span>
+        <span class="meaning">n. 电影明星</span>
+        <button class="play-btn" onclick="playPronunciation('film star')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">pop star</span>
+        <span class="phonetic">/pɒp stɑː(r)/</span>
+        <span class="meaning">n. 歌星；流行音乐明星</span>
+        <button class="play-btn" onclick="playPronunciation('pop star')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">cook</span>
+        <span class="phonetic">/kʊk/</span>
+        <span class="meaning">n. 厨师；v. 烹饪，煮</span>
+        <button class="play-btn" onclick="playPronunciation('cook')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">doctor</span>
+        <span class="phonetic">/ˈdɒktə(r)/</span>
+        <span class="meaning">n. 医生；博士</span>
+        <button class="play-btn" onclick="playPronunciation('doctor')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">dentist</span>
+        <span class="phonetic">/ˈdentɪst/</span>
+        <span class="meaning">n. 牙医</span>
+        <button class="play-btn" onclick="playPronunciation('dentist')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">nurse</span>
+        <span class="phonetic">/nɜːs/</span>
+        <span class="meaning">n. 护士；v. 照顾，护理</span>
+        <button class="play-btn" onclick="playPronunciation('nurse')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">farmer</span>
+        <span class="phonetic">/ˈfɑːmə(r)/</span>
+        <span class="meaning">n. 农场主；农民</span>
+        <button class="play-btn" onclick="playPronunciation('farmer')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">pirate</span>
+        <span class="phonetic">/ˈpaɪrət/</span>
+        <span class="meaning">n. 海盗；v. 盗版，剽窃</span>
+        <button class="play-btn" onclick="playPronunciation('pirate')">播放发音</button>
+    </div>
+
+    <!-- 物品类单词 -->
+    <div class="category">物品类</div>
+    <div class="word-item">
+        <span class="word">treasure</span>
+        <span class="phonetic">/ˈtreʒə(r)/</span>
+        <span class="meaning">n. 宝藏，珍宝；v. 珍视</span>
+        <button class="play-btn" onclick="playPronunciation('treasure')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">present</span>
+        <span class="phonetic">/ˈpreznt/（n.）;/prɪˈzent/（v.）</span>
+        <span class="meaning">n. 礼物，赠品；v. 赠送，呈现</span>
+        <button class="play-btn" onclick="playPronunciation('present')">播放发音（n.）</button>
+        <button class="play-btn" onclick="playPronunciation('present', 'verb')">播放发音（v.）</button>
+    </div>
+    <div class="word-item">
+        <span class="word">costume</span>
+        <span class="phonetic">/ˈkɒstjuːm/</span>
+        <span class="meaning">n. 戏服；服装（特定场合穿的）</span>
+        <button class="play-btn" onclick="playPronunciation('costume')">播放发音</button>
+    </div>
+
+    <!-- 动词类单词 -->
+    <div class="category">动词类</div>
+    <div class="word-item">
+        <span class="word">feed</span>
+        <span class="phonetic">/fiːd/</span>
+        <span class="meaning">v. 喂，喂养；供给（过去式/过去分词：fed）</span>
+        <button class="play-btn" onclick="playPronunciation('feed')">播放发音</button>
+    </div>
+
+    <!-- 形容词类单词 -->
+    <div class="category">形容词类</div>
+    <div class="word-item">
+        <span class="word">thin</span>
+        <span class="phonetic">/θɪn/</span>
+        <span class="meaning">adj. 瘦的；薄的；稀疏的（反义词：fat）</span>
+        <button class="play-btn" onclick="playPronunciation('thin')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">fat</span>
+        <span class="phonetic">/fæt/</span>
+        <span class="meaning">adj. 肥胖的；多脂肪的（反义词：thin）</span>
+        <button class="play-btn" onclick="playPronunciation('fat')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">straight</span>
+        <span class="phonetic">/streɪt/</span>
+        <span class="meaning">adj. 直的；笔直的（反义词：curly）</span>
+        <button class="play-btn" onclick="playPronunciation('straight')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">curly</span>
+        <span class="phonetic">/ˈkɜːli/</span>
+        <span class="meaning">adj. 卷曲的；卷毛的（反义词：straight）</span>
+        <button class="play-btn" onclick="playPronunciation('curly')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">tall</span>
+        <span class="phonetic">/tɔːl/</span>
+        <span class="meaning">adj. 高的；高大的（反义词：short）</span>
+        <button class="play-btn" onclick="playPronunciation('tall')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">short</span>
+        <span class="phonetic">/ʃɔːt/</span>
+        <span class="meaning">adj. 矮的；短的（反义词：tall）</span>
+        <button class="play-btn" onclick="playPronunciation('short')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">blonde</span>
+        <span class="phonetic">/blɒnd/</span>
+        <span class="meaning">adj. （头发）金黄的；n. 金发的人</span>
+        <button class="play-btn" onclick="playPronunciation('blonde')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">fair</span>
+        <span class="phonetic">/feə(r)/</span>
+        <span class="meaning">adj. （头发）浅色的；（肤色）白皙的；公平的</span>
+        <button class="play-btn" onclick="playPronunciation('fair')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">beautiful</span>
+        <span class="phonetic">/ˈbjuːtɪfl/</span>
+        <span class="meaning">adj. 漂亮的；美丽的（反义词：ugly）</span>
+        <button class="play-btn" onclick="playPronunciation('beautiful')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">ugly</span>
+        <span class="phonetic">/ˈʌɡli/</span>
+        <span class="meaning">adj. 丑陋的；难看的（反义词：beautiful）</span>
+        <button class="play-btn" onclick="playPronunciation('ugly')">播放发音</button>
+    </div>
+
+    <!-- 身体部位相关名词 -->
+    <div class="category">身体部位相关名词</div>
+    <div class="word-item">
+        <span class="word">beard</span>
+        <span class="phonetic">/bɪəd/</span>
+        <span class="meaning">n. 络腮胡，胡子（覆盖下巴、脸颊的毛发）</span>
+        <button class="play-btn" onclick="playPronunciation('beard')">播放发音</button>
+    </div>
+    <div class="word-item">
+        <span class="word">moustache</span>
+        <span class="phonetic">/məˈstɑːʃ/</span>
+        <span class="meaning">n. （嘴唇上面的）小胡子，八字胡</span>
+        <button class="play-btn" onclick="playPronunciation('moustache')">播放发音</button>
+    </div>
+
+    <script>
+        // 语音合成功能（优化多词性发音）
+        function playPronunciation(word, type = 'default') {
+            // 停止当前播放的语音，避免重叠
+            window.speechSynthesis.cancel();
+            
+            // 处理多词性单词的发音差异（如present）
+            let utteranceText = word;
+            if (word === 'present' && type === 'verb') {
+                // 动词"present"（赠送）需强调重音位置，通过语境提示发音
+                utteranceText = 'present (to give something)';
+            }
+            
+            // 创建语音实例并设置参数
+            const utterance = new SpeechSynthesisUtterance(utteranceText);
+            utterance.lang = 'en-US'; // 美式英语发音
+            utterance.rate = 0.9; // 语速稍慢，便于听清
+            utterance.pitch = 1; // 音调正常
+            
+            // 播放语音
+            window.speechSynthesis.speak(utterance);
+        }
+    </script>
+</body>
+</html>
